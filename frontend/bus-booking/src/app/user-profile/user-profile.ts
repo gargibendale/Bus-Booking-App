@@ -10,10 +10,11 @@ import { signal } from '@angular/core';
 import { BusService } from '../bus-service';
 import { effect } from '@angular/core';
 import { MatSnackBar } from '@angular/material/snack-bar';
+import { SlicePipe } from '@angular/common';
 
 @Component({
   selector: 'app-user-profile',
-  imports: [ReactiveFormsModule, LowerCasePipe, DatePipe],
+  imports: [ReactiveFormsModule, SlicePipe],
   templateUrl: './user-profile.html',
   styleUrl: './user-profile.scss',
 })

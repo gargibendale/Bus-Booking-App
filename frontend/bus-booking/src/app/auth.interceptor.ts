@@ -1,10 +1,5 @@
-import { inject, Injectable } from '@angular/core';
-import { HttpInterceptor } from '@angular/common/http';
-import { HttpRequest, HttpHandler, HttpEvent } from '@angular/common/http';
-import { Observable } from 'rxjs';
-import { HTTP_INTERCEPTORS } from '@angular/common/http';
+import { inject } from '@angular/core';
 import { catchError } from 'rxjs';
-import { HttpErrorResponse } from '@angular/common/http';
 import { AuthService } from './auth-service';
 import { Router } from '@angular/router';
 import { throwError } from 'rxjs';

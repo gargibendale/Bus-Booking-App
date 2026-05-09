@@ -830,3 +830,7 @@
 2026-02-12 20:16:59.378 | DEBUG    | main:lifespan:13 - Happy logging with Loguru!
 2026-02-12 20:16:59.462 | INFO     | main:lifespan:15 - Connected to PostgreSQL and created the tables
 2026-02-13 00:11:34.155 | INFO     | main:lifespan:19 - Application shutdown😴
+2026-05-08 12:06:59.219 | DEBUG    | main:lifespan:13 - Happy logging with Loguru!
+2026-05-08 12:06:59.303 | INFO     | main:lifespan:15 - Connected to PostgreSQL and created the tables
+2026-05-09 13:03:14.584 | DEBUG    | main:lifespan:13 - Happy logging with Loguru!
+2026-05-09 13:03:14.773 | INFO     | main:lifespan:15 - Connected to PostgreSQL and created the tables

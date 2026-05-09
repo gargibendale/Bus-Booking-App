@@ -9,7 +9,6 @@ import { FormArray, FormBuilder, FormGroup, ReactiveFormsModule, Validators } fr
 import { effect } from '@angular/core';
 import { AuthService } from '../auth-service';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { MatSnackBarModule } from '@angular/material/snack-bar';
 import { MatSnackBar } from '@angular/material/snack-bar';
 import { BusSchedule } from '../bus-schedule';
 

@@ -3,7 +3,6 @@ import { HttpClient, HttpHeaders, HttpParams } from '@angular/common/http';
 import { User } from './user';
 import { Observable, BehaviorSubject, tap } from 'rxjs';
 import { AuthService } from './auth-service';
-import { catchError } from 'rxjs';
 import { HttpErrorResponse } from '@angular/common/http';
 import { throwError } from 'rxjs';
 
@@ -12,10 +11,10 @@ import { throwError } from 'rxjs';
 })
 export class UserService {
 
-  apiUrl = "https://gargibendale.lol/busapp/sign_up";
-  tokenUrl = "https://gargibendale.lol/busapp/token";
-  passwordUrl = "https://gargibendale.lol/busapp/change_password";
-  editProfileUrl = "https://gargibendale.lol/busapp/update_user/";
+  apiUrl = "http://127.0.0.1:8000/busapp/sign_up";
+  tokenUrl = "http://127.0.0.1:8000/busapp/token";
+  passwordUrl = "http://127.0.0.1:8000/busapp/change_password";
+  editProfileUrl = "http://127.0.0.1:8000/busapp/update_user/";
 
   // auth state
   private _isLoggedIn$ = new BehaviorSubject<boolean>(!!localStorage.getItem('access_token'));
@@ -57,7 +56,7 @@ export class UserService {
   }
 
   getMe() {
-    return this.http.get<User>('https://gargibendale.lol/busapp/me');
+    return this.http.get<User>('http://127.0.0.1:8000/busapp/me');
   }
 
   userUpdate(id: string, name: string,

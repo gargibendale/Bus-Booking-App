@@ -13,7 +13,7 @@ password = urllib.parse.quote_plus(os.getenv("DB_PASSWORD"))
 db_name = urllib.parse.quote_plus(os.getenv("DB_NAME"))
 
 DATABASE_URL = (
-    f"postgresql+psycopg2://{username}:{password}@{db_host}/{db_name}?sslmode=require"
+    f"postgresql+psycopg2://{username}:{password}@{db_host}/{db_name}?sslmode=disable"
 )
 
 engine = create_engine(DATABASE_URL)

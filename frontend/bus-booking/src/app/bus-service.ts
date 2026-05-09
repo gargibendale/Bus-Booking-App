@@ -34,13 +34,13 @@ export class BusService {
     return data ? JSON.parse(data) : null;
   }
 
-  apiUrl = "https://gargibendale.lol/busapp/search";
-  seatsUrl = "https://gargibendale.lol/busapp/fetch_seats";
-  bookingUrl = "https://gargibendale.lol/busapp/book_ticket";
-  lazyLoadUrl = "https://gargibendale.lol/busapp/search_lazy_load";
-  fetchTicketsUrl = "https://gargibendale.lol/busapp/tickets";
-  fetchTicketByIDUrl = "https://gargibendale.lol/busapp/fetch_ticket";
-  cancelTicketUrl = "https://gargibendale.lol/busapp/cancel_ticket";
+  apiUrl = "http://127.0.0.1:8000/busapp/search";
+  seatsUrl = "http://127.0.0.1:8000/busapp/fetch_seats";
+  bookingUrl = "http://127.0.0.1:8000/busapp/book_ticket";
+  lazyLoadUrl = "http://127.0.0.1:8000/busapp/search_lazy_load";
+  fetchTicketsUrl = "http://127.0.0.1:8000/busapp/tickets";
+  fetchTicketByIDUrl = "http://127.0.0.1:8000/busapp/fetch_ticket";
+  cancelTicketUrl = "http://127.0.0.1:8000/busapp/cancel_ticket";
 
   constructor(private http: HttpClient) { }
 
@@ -98,7 +98,7 @@ export class BusService {
 
   getSchedule(busId: number, travelDate: string) {
     return this.http.get<BusSchedule>(
-      `https://gargibendale.lol/busapp/schedule/${busId}`,
+      `http://127.0.0.1:8000/busapp/schedule/${busId}`,
       { params: { travel_date: travelDate } }
     );
   }

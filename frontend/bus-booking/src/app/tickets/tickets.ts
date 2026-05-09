@@ -13,7 +13,7 @@ import { MatSnackBar } from '@angular/material/snack-bar';
 
 @Component({
   selector: 'app-tickets',
-  imports: [DatePipe, NgClass],
+  imports: [DatePipe],
   templateUrl: './tickets.html',
   styleUrl: './tickets.scss',
 })
